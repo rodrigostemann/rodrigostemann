@@ -1,0 +1,15 @@
+## Rodrigo Stemann
+
+I run [Beyond Agency](https://www.beyondagency.cl), a digital marketing agency in Santiago, Chile. We manage Google Ads, Meta Ads and SEO for our clients, and most of their sites run on WordPress.
+
+These plugins came out of that work. Each one started as a fix for a problem we kept seeing across client sites, and all of them are in production today.
+
+| Plugin | What it does |
+|---|---|
+| [Beyond Tracking](https://github.com/rodrigostemann/beyond-tracking) | GA4, Google Ads and Meta Pixel without Google Tag Manager. Tracks WhatsApp, phone, email and form clicks, plus the full WooCommerce funnel. |
+| [Beyond SEO](https://github.com/rodrigostemann/beyond-seo) | SEO audit in 13 sections with history, bulk image ALT fixing, redirects with a 404 log, schema markup and AI-assisted titles and descriptions. |
+| [Beyond WhatsApp](https://github.com/rodrigostemann/beyond-whatsapp) | Floating WhatsApp button with a different number per page. Each message carries a short code that says which campaign the lead came from. |
+| [Beyond Optimization](https://github.com/rodrigostemann/beyond-optimization) | WebP images served without JavaScript, native lazy loading, LCP hints and browser caching. No external services, and the originals are never touched. |
+| [Beyond Descuentos](https://github.com/rodrigostemann/beyond-descuentos) | Scheduled discount campaigns for WooCommerce, with badges, a countdown bar and a sales report per campaign. |
+
+They are written in English with a Spanish translation, and they are released under the GPL.
