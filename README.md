@@ -1,8 +1,8 @@
-## Rodrigo Stemann
+## Hi, I'm Rodrigo Stemann
 
-I run [Beyond Agency](https://www.beyondagency.cl), a digital marketing agency in Santiago, Chile. We manage Google Ads, Meta Ads and SEO for our clients, and most of their sites run on WordPress.
+I work at [Beyond Agency](https://www.beyondagency.cl), a digital marketing agency in Santiago, Chile. My work covers Google Ads, Meta Ads, SEO and WordPress development, and I write the tools we use on client sites.
 
-These plugins came out of that work. Each one started as a fix for a problem we kept seeing across client sites, and all of them are in production today.
+These plugins came out of that work. Each one started as a fix for a problem I kept seeing across client sites, and all of them are in production today.
 
 | Plugin | What it does |
 |---|---|
@@ -12,4 +12,4 @@ These plugins came out of that work. Each one started as a fix for a problem we 
 | [Beyond Optimization](https://github.com/rodrigostemann/beyond-optimization) | WebP images served without JavaScript, native lazy loading, LCP hints and browser caching. No external services, and the originals are never touched. |
 | [Beyond Descuentos](https://github.com/rodrigostemann/beyond-descuentos) | Scheduled discount campaigns for WooCommerce, with badges, a countdown bar and a sales report per campaign. |
 
-They are written in English with a Spanish translation, and they are released under the GPL.
+They are written in PHP and JavaScript, in English with a Spanish translation, and released under the GPL.
